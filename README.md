@@ -5,6 +5,8 @@ Agent skills for using the [pixi](https://pixi.sh) package manager with ROS 2
 a self-contained Claude Code skill (`SKILL.md` + `references/`) whose claims were
 verified on a real machine and validated with fresh sub-agents.
 
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 [TOC]
 
 ## Skills
@@ -58,4 +60,4 @@ This repo is meant to be kept current as pixi / ROS 2 / RoboStack evolve.
 
 ## License
 
-No license file yet — add one before publishing (e.g. MIT or Apache-2.0).
+[Apache License 2.0](LICENSE). © 2026 TomiXRM.
