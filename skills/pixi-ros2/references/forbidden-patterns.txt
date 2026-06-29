@@ -1,0 +1,26 @@
+# Commands that mean the agent left the pixi-managed path.
+# These corrupt a pixi + RoboStack workspace. Use the pixi equivalent instead.
+# (Matchable substrings; one concern per line.)
+
+sudo apt install
+apt-get install
+apt install
+pip install
+pip3 install
+python -m pip install
+conda install
+mamba install
+rosdep install
+rosdep init
+source /opt/ros
+source /opt/ros/jazzy/setup.bash
+. /opt/ros
+
+# Never hand-edit the lockfile; let `pixi add` / `pixi lock` regenerate it.
+manual edit pixi.lock
+
+# ---------------------------------------------------------------------------
+# ALLOWED (do not flag): sourcing the colcon overlay ONLY via pixi activation.
+#   [activation] scripts = ["install/setup.sh"]
+# This is the supported way to overlay your built workspace; it is NOT the same
+# as sourcing a system ROS under /opt/ros.
